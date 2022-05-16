@@ -4,5 +4,4 @@
 |Sr.no | Name | Branch | Address | Hobbies | Photo |
 |------|------|--------|---------|---------|-------|
 |1|Supriya Chougale|Computer Science|Siddheshwar road Galataga.|Singing,Dancing.|![supriya](https://user-images.githubusercontent.com/105476543/168639718-8cd5afd7-369b-4333-8644-52b4eb708cd1.jpg)|
-
-
+|2|SHIVANI RAIKAR |BIO-MEDICAL|KUDTARKAR COMPOUND,NEAR SHIVNATH TEMPLE,SONARWADA,BAAD,KARWAR|DANCING,SINGING,DRAWING|  ![WhatsApp Image 2022-05-16 at 11 40 07 PM](https://user-images.githubusercontent.com/105476622/168656646-c29df6b8-38f6-41ff-8598-d1a07a38c302.jpeg)  |
