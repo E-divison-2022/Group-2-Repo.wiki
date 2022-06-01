@@ -42,6 +42,13 @@
 |4. | Machine should be user-friendly.|
 |5. | It should be non toxic.|
 
+### Problem definition version 1.1 :- 
+ Design a automatic dispensing machine 
+ which should be accurately dispense 
+ a electronic components like wires, resistors,
+ diodes etc. And It should be portable and user-friendly. 
+  
+
 
   
 
