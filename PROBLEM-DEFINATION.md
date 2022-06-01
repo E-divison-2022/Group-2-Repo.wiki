@@ -1,5 +1,5 @@
 ## ~Need statement :
-   Exploration studio at KLETECH belagavi campus is in need 0f an automatic electronic component despensing machine.
+   Exploration studio at KLETECH belagavi campus is in need 0f an automatic electronic component dispensing machine.
 
 ## 1.1 Question and Answer
          Table 1 : Question and Answers
@@ -18,6 +18,21 @@
 |11. | What is the duration of the machine should be worked? | It should work f0r 2-3 hours continuously.| constraint |
 |12. |Within how many days do you expect it to be ready?| Within 2-3 months. | constraint |
 |12. |Within how many days do you expect it to be ready? | Within 2-3 months.| constraint |
+
+
+##  1.2 Basic survey and requirements 
+           Table 2: Observation from a literature survey
+|SI .No | Observation from a surveys | Requirements |
+|-------|----------------------------|--------------|
+|1.     |Weight of the machine | It should be easy to carry and transportable |
+|2.     |Cost | Machine should built with minimum budget |
+|3.     |Number of components should dispense at once | It should dispense only one component at once. |
+|4.     |Materials to be used | Materials used to built must be non toxic and light weight |
+
+## 1.3 Identifying client's Objectives
+
+
+  
 
 
 
