@@ -1,5 +1,5 @@
 ## ~Need statement :
-   Exploration studio at KLETECH belagavi campus is in need 0f an automatic electronic component dispensing machine.
+   Exploration studio at KLETECH belagavi campus is in need of an automatic electronic component dispensing machine.
 
 ## 1.1 Question and Answer
          Table 1 : Question and Answers
@@ -30,6 +30,17 @@
 |4.     |Materials to be used | Materials used to built must be non toxic and light weight |
 
 ## 1.3 Identifying client's Objectives
+    step 1: Prepare a list of design Objectives
+
+                    Table 3: Objectives Identified 
+
+| SI.NO | Objectives |
+|-------|------------|
+|1. | Machine should be automatic. |
+|2. | Machine should be portable. |
+|3. | Machine should be hygienic. |
+|4. | Machine should be user-friendly.|
+|5. | It should be non toxic.|
 
 
   
