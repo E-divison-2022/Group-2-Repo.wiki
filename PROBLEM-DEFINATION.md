@@ -67,7 +67,7 @@
     Design a automatic dispensing machine, which should accurately  dispense electronic components like wires, resistors, Diodes etc. and it should be portable and user friendly. The machine should be weighs less than 3kg, Machine should not exceed volume of 8 cubic feet, should be able to dispense one component at once, budget to build should not exceed Rs.3000/-, and it should work for 2-3 hours continuously, it should be ready within 3 months.
 
 
-## Establish functions 
+## 1.5 Establish functions 
      step 1: Prepare a list of design functions 
 
              Table 5: Identified constraints 
@@ -85,7 +85,7 @@
 |10.| It should safely cased|
 
 ### Problem definition version 1.3:-
-      Design
+      Design a automatic dispensing machine which should be automatically dispense a electronic components like wires, resistors ,DC motors, LED bulbs etc. and it should be portable and user-friendly. the machine should be weighs less than 3 kg, the machine should not exceed 8 cubic feet, should bre able to dispense one component at once, budget to build should not exceed RS.3000/-, and it should work for 2-3 hours continuously, it should be ready within 3 months. most preferably the machine should be safe for users and easy to manage it should dispense proper component and it should dispense  
    
 
    
