@@ -62,12 +62,11 @@
 |6.  | It should work 2-3 hours continuously.|
 |7.  | The budget of the machine should be less than 3000/- |
 |8.  | It should be ready within 2-3 months |
+
+### Problem definition version 1.2 :- 
+    Design a automatic dispensing machine, which is able to 
    
   
-
-
-  
-
 
 
 
