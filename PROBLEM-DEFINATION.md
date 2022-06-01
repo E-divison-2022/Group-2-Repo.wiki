@@ -46,7 +46,23 @@
  Design a automatic dispensing machine 
  which should be accurately dispense 
  a electronic components like wires, resistors,
- diodes etc. And It should be portable and user-friendly. 
+ diodes etc. And It should be portable and user-friendly.
+
+## 1.4 Identify constraints
+   step 1:Prepare a list of design constraints
+
+              Table 4: Identified constraints
+|SI .No | constraints |
+|-------|-------------|
+|1.  | Weight of the machine should be less than 3kg. |
+|2.  | Size of the machine 2ft*2ft*2ft |
+|3.  | It holds Resistors, Wires, DC motors, LED bulbs |
+|4.  | Machine should have 4-5 compartments |
+|5.  | It should dispense one component at once |
+|6.  | It should work 2-3 hours continuously.|
+|7.  | The budget of the machine should be less than 3000/- |
+|8.  | It should be ready within 2-3 months |
+   
   
 
 
