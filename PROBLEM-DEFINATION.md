@@ -56,15 +56,13 @@
 |-------|-------------|
 |1.  | Weight of the machine should be less than 3kg. |
 |2.  | Size of the machine 2ft*2ft*2ft |
-|3.  | It holds Resistors, Wires, DC motors, LED bulbs |
-|4.  | Machine should have 4-5 compartments |
-|5.  | It should dispense one component at once |
-|6.  | It should work 2-3 hours continuously.|
-|7.  | The budget of the machine should be less than 3000/- |
-|8.  | It should be ready within 2-3 months |
+|3.  | Machine should have 4-5 compartments |
+|4.  | It should work 2-3 hours continuously.|
+|5.  | The budget of the machine should be less than 3000/- |
+|6.  | It should be ready within 2-3 months |
 
 ### Problem definition version 1.2 :- 
-    Design a automatic dispensing machine, which should accurately  dispense electronic components like wires, resistors, Diodes etc. and it should be portable and user friendly. The machine should be weighs less than 3kg, Machine should not exceed volume of 8 cubic feet, should be able to dispense one component at once, budget to build should not exceed Rs.3000/-, and it should work for 2-3 hours continuously, it should be ready within 3 months.
+    Design a automatic dispensing machine, which should accurately  dispense electronic components like wires, resistors, Diodes etc. and it should be portable and user friendly. The machine should be weighs less than 3kg, Machine should not exceed volume of 8 cubic feet, budget to build should not exceed Rs.3000/-, and it should work for 2-3 hours continuously, it should be ready within 3 months.
 
 
 ## 1.5 Establish functions 
