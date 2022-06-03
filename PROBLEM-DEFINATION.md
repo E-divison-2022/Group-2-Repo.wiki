@@ -71,7 +71,7 @@
              Table 5: Identified constraints 
 |SI .No| Functions |
 |------|-----------|
-|1. | It should be safe |
+|1. | It should store electronic components.|
 |2. | It should be easy to manage. |
 |3. | It should dispense a proper component |
 |4. | It should dispense all the components separately |
@@ -81,6 +81,7 @@
 |8. | It should sense palm |
 |9. | It should pick it and dispense |
 |10.| It should safely cased|
+|11.| It should dispense one component at once | 
 
 ### Problem definition version 1.3:-
       Design a automatic dispensing machine which should be automatically dispense a electronic components like wires, resistors ,DC motors, LED bulbs etc. and it should be portable and user-friendly. the machine should be weighs less than 3 kg, the machine should not exceed 8 cubic feet, should be able to dispense one component at once, budget to build should not exceed RS.3000/-, and it should work for 2-3 hours continuously, it should be ready within 3 months. most preferably the machine should be safe for users and easy to manage it should dispense proper component and it should dispense all components separately and it must indicate power supply and process completion. It should able to sense the components and palm and it should pick and dispense them. and it should be safely cased.   
