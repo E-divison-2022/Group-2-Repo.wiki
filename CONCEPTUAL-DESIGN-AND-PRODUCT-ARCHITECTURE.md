@@ -10,3 +10,6 @@
 |6. | It should sense palm |
 |7. | It should dispense one component at once |
 
+
+
+
