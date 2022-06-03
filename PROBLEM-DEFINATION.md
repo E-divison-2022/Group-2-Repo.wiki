@@ -15,7 +15,7 @@
 |8.  |What is the design of the machine should be? | The machine should be cubic in shape. | Objective |
 |9.  |What is the budget of the machine? | Less than 3000/- | constraint |
 |10. |It should work on battery or power supply? | On power supply | Function |
-|11. | What is the duration of the machine should be worked? | It should work f0r 2-3 hours continuously.| constraint |
+|11. | What is the duration of the machine should be worked? | It should work for 2-3 hours continuously.| constraint |
 |12. |Within how many days do you expect it to be ready?| Within 2-3 months. | constraint |
 |12. |Within how many days do you expect it to be ready? | Within 2-3 months.| constraint |
 
