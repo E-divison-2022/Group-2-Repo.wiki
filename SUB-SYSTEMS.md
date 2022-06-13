@@ -2,7 +2,8 @@
  
 |SI.NO | Subsystem |
 |------|-----------|
-|1|Storing Unit |
-|2|Sensing Unit |
-|3|Indications  |
-|4|Casing |
+|1|Command Unit |
+|2|Storing Unit |
+|3|sensing Unit |
+|4|dispensing Unit |
+
