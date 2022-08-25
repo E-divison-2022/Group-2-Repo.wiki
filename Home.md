@@ -2,8 +2,8 @@
 ## Welcome to the KLE E2-ENGINEERING EXPLORATION
 ### Staff Incharge: DR SUJATA PATIL
 #### Need statement : Exploration studio at KLETECH Belagavi campus is in need of an automatic electronic component dispensing machine.
-| MENTOR | HOBBIES | PHOTO |
-|--------|---------|-------|
+| MENTOR | HOBBIES | 
+|--------|---------|
 | Dr.Sujata Patil | Programming,Cooking,Playing chess,Reading | 
 
 
