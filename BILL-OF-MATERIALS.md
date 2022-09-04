@@ -5,4 +5,4 @@
 |3|4 channel relay|1|
 |4|IR sensor|4|
 |5|Card|1|
-|6|Electronic components|
+|6|Electronic components|4|
