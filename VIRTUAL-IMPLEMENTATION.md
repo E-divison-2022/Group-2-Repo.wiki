@@ -12,7 +12,7 @@
 
 <img src="https://user-images.githubusercontent.com/105476543/188294416-62d4bc93-9627-4cf1-a4bb-2b040668f98b.png" width=200 height=300>
 
-<img src="https://user-images.githubusercontent.com/105476543/188294432-c17febc9-1a66-4753-9a17-f67815c0fc81.png" width=400 height=200>
+<img src="https://user-images.githubusercontent.com/105476543/188294432-c17febc9-1a66-4753-9a17-f67815c0fc81.png" width=200 height=200>
 
 
 
