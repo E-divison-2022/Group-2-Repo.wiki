@@ -1,5 +1,5 @@
-|SI.NO|COMPONENTS|QUANTITY|
-|-----|----------|--------|
+|SI.NO|COMPONENTS|QUANTITY|COST|
+|-----|----------|--------|----|
 |1|DC Motor|4|
 |2|Spring|4|
 |3|4 channel relay|1|
