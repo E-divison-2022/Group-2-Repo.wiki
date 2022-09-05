@@ -9,7 +9,7 @@ Sl. No | Item with description | Quantity | Price in Rs.
 3 | 4 channel relay | 1 | 274
 4 | spring | 4 | 100
 5 | Electronic   components | 4 | 200
-  |   |Total | 2694
+|  |    |Total | 2694|
 
 
 
