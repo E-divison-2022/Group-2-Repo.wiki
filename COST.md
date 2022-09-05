@@ -10,6 +10,7 @@ Sl. No | Item with description | Quantity | Price in Rs.
 6 | spring | 4 | 100
 7|card|1|100
 8 | Electronic   components | 4 | 200
+9|Adapter|1|299|
 |  |    |Total | 2794|
 
 
